@@ -31,7 +31,7 @@ Python 3.15 and [uv](https://docs.astral.sh/uv/); `uv.lock` fixes every package 
 | `tenniscoaching.tables false` | the main regressions on earlier calendars | `results/estimates/tennis_coaching_errors.json` | about 4 min |
 | `tenniscoaching.tables real` | the main regressions | `results/estimates/tennis_coaching_estimates.json` | 26 s |
 | `tenniscoaching.checks` | Futures categories, early endings, other samples, the same players over time | `results/estimates/tennis_coaching_checks.json` | about 1 min |
-| `tenniscoaching.local` | matches with one local player, with the host countries in `hosts.csv` | `results/estimates/tennis_coaching_local.json` | about 1.5 min |
+| `tenniscoaching.local` | matches with one home player, with the host countries in `hosts.csv` | `results/estimates/tennis_coaching_local.json` | about 1.5 min |
 | `tenniscoaching.reform` | the rule apart from the reform of the Challenger Tour | `results/estimates/tennis_coaching_reform.json` | about 2 min |
 | `tenniscoaching.support` | weights, trends and the version with one Challenger draw | `results/estimates/tennis_coaching_support.json` | about 1.5 min |
 | `tenniscoaching.wikipedia` | the results in the match files compared with Wikipedia | `results/estimates/tennis_coaching_wikipedia.json` | about 1 min |

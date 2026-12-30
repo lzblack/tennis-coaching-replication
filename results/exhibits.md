@@ -40,7 +40,7 @@ Notes: The comeback rate is the share of players who won the match after losing 
 | Matches | 82,187 | 148,226 | 101,504 |
 | Matches with coaching newly allowed | 16,194 | 82,233 | 37,572 |
 
-Notes: Each estimate is the coefficient on the indicator for newly allowed coaching from a separate linear regression (Equation 1). The controls are quarter effects and, for each level and draw, a constant, the log ratio of the two players' rankings (zero if a ranking is missing) and an indicator for a missing ranking. Column (1) uses the dates of the ATP Tour (July 2022) and the Challenger Tour (January 2023), with Futures as the main comparison. Column (2) adds the date of Futures (April 2024). Column (3) uses the date of Futures alone and compares Futures with the two higher levels, where coaching was already allowed. The minimum detectable effect is 2.8 standard errors. A test at the 5% level detects an effect of this size 80% of the time. In column (1), the root mean square is the larger of the values with and without Challenger qualifying, because the files hold little Challenger qualifying before 2016. Below each estimate are its standard error in parentheses and its 95% confidence interval in brackets. The standard error is the larger of the clustered standard error (by player or by tournament) and the root mean square of the placebo estimates (Section 3.3). \* p < 0.10, \*\* p < 0.05, \*\*\* p < 0.01. Source: Sackmann (2026).
+Notes: Each estimate is the coefficient on the indicator for newly allowed coaching from a separate linear regression (Equation 1). The controls are calendar-quarter effects and, for each level and draw, a constant, the log ratio of the two players' rankings (zero if a ranking is missing) and an indicator for a missing ranking. Column (1) uses the dates of the ATP Tour (July 2022) and the Challenger Tour (January 2023), with Futures as the main comparison. Column (2) adds the date of Futures (April 2024). Column (3) uses the date of Futures alone and compares Futures with the two higher levels, where coaching was already allowed. The minimum detectable effect is 2.8 standard errors. A test at the 5% level detects an effect of this size 80% of the time. In column (1), the root mean square is the larger of the values with and without Challenger qualifying, because the files hold little Challenger qualifying before 2016. Below each estimate are its standard error in parentheses and its 95% confidence interval in brackets. The standard error is the larger of the clustered standard error (by player or by tournament) and the root mean square of the placebo estimates (Section 3.3). \* p < 0.10, \*\* p < 0.05, \*\*\* p < 0.01. Source: Sackmann (2026).
 
 **Figure 2. Comeback rate relative to the comparison levels, by half-year around each rule change**
 
@@ -189,33 +189,33 @@ Notes: Estimates are in percentage points, and in games in column (3). The regre
 
 Notes: Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the last row. That row uses all matches between two differently ranked players and tests for a change in the share of first sets won by the higher-ranked player. The average in the seventh row weights each level by its matches with coaching newly allowed. Davis Cup matches are excluded in every row. Standard errors, 95% confidence intervals and stars are as in Table 2. Source: Sackmann (2026).
 
-**Table A.7. Effect by local status of the two players**
+**Table A.7. Effect by which player competes at home**
 
 |  | (1) Tour and Challenger comparison, 2021 to March 2024 | (2) Three-date comparison, 2021 to June 2026 | (3) Futures comparison, 2023 to June 2026 |
 | --- | --- | --- | --- |
-| Only the player who lost the first set is local | -2.63\*\* | -2.03\* | -1.43 |
+| Only the player who lost the first set is a home player | -2.63\*\* | -2.03\* | -1.43 |
 |  | (1.29) | (1.12) | (1.07) |
 |  | [-5.16, -0.10] | [-4.23, 0.16] | [-3.53, 0.67] |
-| Only the opponent is local | 1.23 | 1.59 | 1.99 |
+| Only the opponent is a home player | 1.23 | 1.59 | 1.99 |
 |  | (1.81) | (1.64) | (2.06) |
 |  | [-2.32, 4.78] | [-1.62, 4.79] | [-2.04, 6.03] |
 | First row minus second row | -3.87 | -3.62 | -3.42 |
 |  | (2.37) | (2.23) | (2.59) |
 |  | [-8.52, 0.79] | [-7.99, 0.75] | [-8.50, 1.66] |
-| Both or neither are local | -0.77 | -0.36 | -0.01 |
+| Both or neither are home players | -0.77 | -0.36 | -0.01 |
 |  | (0.69) | (0.60) | (0.73) |
 |  | [-2.13, 0.59] | [-1.53, 0.81] | [-1.44, 1.42] |
-| Local player won the first set | 2.30 | 2.27\* | 2.24 |
+| Home player won the first set | 2.30 | 2.27\* | 2.24 |
 |  | (1.44) | (1.18) | (1.40) |
 |  | [-0.53, 5.12] | [-0.03, 4.58] | [-0.50, 4.98] |
-| Local player won the match | -0.66 | -0.49 | -0.33 |
+| Home player won the match | -0.66 | -0.49 | -0.33 |
 |  | (1.35) | (1.18) | (1.12) |
 |  | [-3.31, 1.99] | [-2.81, 1.83] | [-2.54, 1.87] |
-| All matches, with controls for local players | -0.81 | -0.38 | 0.03 |
+| All matches, with controls for home players | -0.81 | -0.38 | 0.03 |
 |  | (0.61) | (0.50) | (0.55) |
 |  | [-2.00, 0.38] | [-1.35, 0.60] | [-1.05, 1.11] |
 
-Notes: Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the fifth and sixth rows. A player is local when the tournament takes place in the country that the player represents. The files name the country of each Futures tournament. We assign countries to the other tournaments from their names and check them against the countries of the players with wild cards. The numbers of matches with exactly one local player are 26,666, 49,295 and 34,322 in the three comparisons. The first, second and fourth rows come from separate regressions for each group. The minimum detectable effects for the difference between the first two rows are 6.6, 6.2 and 7.3 percentage points. The fifth and sixth rows use matches with exactly one local player, with the ranking ratio of this player to the opponent. The last row adds two indicators for each level and draw, one for matches in which only the player who lost the first set is local and one for matches in which only the opponent is local. Standard errors, 95% confidence intervals and stars are as in Table 2. Source: Sackmann (2026).
+Notes: Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the fifth and sixth rows. A home player represents the country in which the tournament takes place. The files name the country of each Futures tournament. We assign countries to the other tournaments from their names and check them against the countries of the players with wild cards. The numbers of matches with exactly one home player are 26,666, 49,295 and 34,322 in the three comparisons. The first, second and fourth rows come from separate regressions for each group. The minimum detectable effects for the difference between the first two rows are 6.6, 6.2 and 7.3 percentage points. The fifth and sixth rows use matches with exactly one home player, with the ranking ratio of this player to the opponent. The last row adds two indicators for each level and draw, one for matches in which only the player who lost the first set is a home player and one for matches in which only the opponent is. Standard errors, 95% confidence intervals and stars are as in Table 2. Source: Sackmann (2026).
 
 **Table A.8. Futures categories and matches that ended early**
 

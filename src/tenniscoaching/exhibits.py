@@ -88,7 +88,7 @@ def table2(est: dict[str, Row]) -> str:
     base = [est[f"{t}|base|comeback"] for t in TESTS]
     rows += [["Matches", *(f"{r['n']:,}" for r in base)], ["Matches with coaching newly allowed", *(f"{r['treated']:,}" for r in base)]]
     return md("Table 2. Effect of allowing coaching on the trailing player", ["", *(f"({i}) {t}" for i, t in enumerate(TESTS.values(), 1))], rows,
-              "Each estimate is the coefficient on the indicator for newly allowed coaching from a separate linear regression (Equation 1). The controls are quarter "
+              "Each estimate is the coefficient on the indicator for newly allowed coaching from a separate linear regression (Equation 1). The controls are calendar-quarter "
               "effects and, for each level and draw, a constant, the log ratio of the two players' rankings (zero if a ranking is missing) and an indicator for a missing ranking. "
               "Column (1) uses the dates of the ATP Tour (July 2022) and the Challenger Tour (January 2023), with Futures as the main comparison. Column (2) adds the "
               "date of Futures (April 2024). Column (3) uses the date of Futures alone and compares Futures with the two higher levels, where coaching was already allowed. "
@@ -181,19 +181,19 @@ def table_a2(est: dict[str, Row], ref: dict[str, Row], sup: dict[str, Row]) -> s
 
 def table_a7(loc: dict[str, Row]) -> str:
     spec: list[tuple[str, tuple[str | None, ...]]] = [
-        ("Only the player who lost the first set is local", tuple(f"{t}|own" for t in TESTS)),
-        ("Only the opponent is local", tuple(f"{t}|opponent" for t in TESTS)),
+        ("Only the player who lost the first set is a home player", tuple(f"{t}|own" for t in TESTS)),
+        ("Only the opponent is a home player", tuple(f"{t}|opponent" for t in TESTS)),
         ("First row minus second row", tuple(f"{t}|difference" for t in TESTS)),
-        ("Both or neither are local", tuple(f"{t}|neither" for t in TESTS)),
-        ("Local player won the first set", tuple(f"{t}|first_set" for t in TESTS)),
-        ("Local player won the match", tuple(f"{t}|match" for t in TESTS)),
-        ("All matches, with controls for local players", tuple(f"{t}|control" for t in TESTS))]
+        ("Both or neither are home players", tuple(f"{t}|neither" for t in TESTS)),
+        ("Home player won the first set", tuple(f"{t}|first_set" for t in TESTS)),
+        ("Home player won the match", tuple(f"{t}|match" for t in TESTS)),
+        ("All matches, with controls for home players", tuple(f"{t}|control" for t in TESTS))]
     n, w = ([f"{loc[f'{t}|difference'][k]:{f}}" for t in TESTS] for k, f in (("n", ","), ("detectable", ".1f")))
-    return md("Table A.7. Effect by local status of the two players", ["", *(f"({i}) {t}" for i, t in enumerate(TESTS.values(), 1))], _rows(loc, spec),
-              "Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the fifth and sixth rows. A player is local when the tournament takes place in the country that the player represents. "
+    return md("Table A.7. Effect by which player competes at home", ["", *(f"({i}) {t}" for i, t in enumerate(TESTS.values(), 1))], _rows(loc, spec),
+              "Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the fifth and sixth rows. A home player represents the country in which the tournament takes place. "
               "The files name the country of each Futures tournament. We assign countries to the other tournaments from their names and check them against the countries of the players with wild cards. "
-              f"The numbers of matches with exactly one local player are {n[0]}, {n[1]} and {n[2]} in the three comparisons. The first, second and fourth rows come from separate regressions for each group. The minimum detectable effects for the difference between the first two rows are {w[0]}, {w[1]} and {w[2]} percentage points. "
-              "The fifth and sixth rows use matches with exactly one local player, with the ranking ratio of this player to the opponent. The last row adds two indicators for each level and draw, one for matches in which only the player who lost the first set is local and one for matches in which only the opponent is local. "
+              f"The numbers of matches with exactly one home player are {n[0]}, {n[1]} and {n[2]} in the three comparisons. The first, second and fourth rows come from separate regressions for each group. The minimum detectable effects for the difference between the first two rows are {w[0]}, {w[1]} and {w[2]} percentage points. "
+              "The fifth and sixth rows use matches with exactly one home player, with the ranking ratio of this player to the opponent. The last row adds two indicators for each level and draw, one for matches in which only the player who lost the first set is a home player and one for matches in which only the opponent is. "
               + AS_TABLE_2 + " " + SOURCE)
 
 
