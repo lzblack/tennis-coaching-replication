@@ -191,7 +191,7 @@ def table_a7(loc: dict[str, Row]) -> str:
     n, w = ([f"{loc[f'{t}|difference'][k]:{f}}" for t in TESTS] for k, f in (("n", ","), ("detectable", ".1f")))
     return md("Table A.7. Effect by which player competes at home", ["", *(f"({i}) {t}" for i, t in enumerate(TESTS.values(), 1))], _rows(loc, spec),
               "Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the fifth and sixth rows. A home player represents the country in which the tournament takes place. "
-              "The files name the country of each Futures tournament. We assign countries to the other tournaments from their names and check them against the countries of the players with wild cards. "
+              "The identifier of each Futures tournament in the files includes its country. We assign countries to the other tournaments from their names and check them against the countries of the players with wild cards. "
               f"The numbers of matches with exactly one home player are {n[0]}, {n[1]} and {n[2]} in the three comparisons. The first, second and fourth rows come from separate regressions for each group. The minimum detectable effects for the difference between the first two rows are {w[0]}, {w[1]} and {w[2]} percentage points. "
               "The fifth and sixth rows use matches with exactly one home player, with the ranking ratio of this player to the opponent. The last row adds two indicators for each level and draw, one for matches in which only the player who lost the first set is a home player and one for matches in which only the opponent is. "
               + AS_TABLE_2 + " " + SOURCE)
@@ -205,7 +205,7 @@ def table_a8(chk: dict[str, Row]) -> str:
         ("Match was completed", tuple(f"{t}|completed" for t in TESTS))]
     return md("Table A.8. Futures categories and matches that ended early", ["", *(f"({i}) {t}" for i, t in enumerate(TESTS.values(), 1))], _rows(chk, spec),
               "Estimates are in percentage points. The outcome is winning the match after losing the first set, except in the last row. That row uses all matches that started "
-              "and tests for a change in the share of completed matches. For this row, standard errors are clustered by the player who lost the match or by tournament. M15 and M25 are the two categories of Futures tournaments, with prize money of about $15,000 and $25,000. The files distinguish them only from 2019, so the first two rows use the root mean square of the placebo estimates from the same comparison with all Futures. The third row adds matches "
+              "and tests for a change in the share of completed matches. For this row, standard errors are clustered by the player who lost the match or by tournament. M15 and M25 are the two categories of Futures tournaments, with prize money of $15,000 and $25,000 ($30,000 for M25 since 2025). The files distinguish them only from 2019, so the first two rows use the root mean square of the placebo estimates from the same comparison with all Futures. The third row adds matches "
               "that ended because a player withdrew or was disqualified, or without a recorded finish, after a finished first set. " + AS_TABLE_2 + " " + SOURCE)
 
 
@@ -361,7 +361,7 @@ def main(argv: list[str]) -> None:
     figure2(est, dest / "fig/figure2_event_time")
     f1 = ("**Figure 1. Comeback rate by level and half-year**\n\n![](fig/figure1_rates.png)\n\nNotes: "
           "The comeback rate is the share of players who won the match after losing the first set. The figure shows raw rates from July 2018, with 95% confidence intervals that treat matches as independent. The vertical axis starts at 10%. The dashed line marks the date of the rule change at the level. An open marker denotes a half-year with matches from before and after this date. "
-          "The shaded area marks the months in which selected Futures tournaments allowed coaching on trial. Few matches were played in 2020. The files end on June 1, 2026, and on May 17 for the ATP Tour. " + SOURCE)
+          "The shaded area marks January 2023 to March 2024, from the start of the trial at selected Futures tournaments to the last month before all Futures tournaments allowed coaching. Few matches were played in 2020. The last tournaments in the sample are dated June 1, 2026, and May 17 for the ATP Tour. " + SOURCE)
     f2 = ("**Figure 2. Comeback rate relative to the comparison levels, by half-year around each rule change**\n\n![](fig/figure2_event_time.png)\n\nNotes: The figure shows differences in the comeback rate between the level "
           "and its comparison levels, relative to the last six months before the change. The open marker denotes this baseline, set to zero. The bars are 95% confidence intervals for each point on its own, with the larger of the two standard errors as in Table 2. The controls are those of Table 2. "
           "Where fewer than three months remain at the start or end of the period, we add them to the nearest half-year. The first two panels run from July 2018 to March 2024, and the third runs from January 2023 to June 2026. Points in a lighter color lie mostly before January 2021 and are not used in Table 2. " + SOURCE)
