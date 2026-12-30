@@ -1,0 +1,42 @@
+{
+ "chall": {
+  "agree_percent": 99.00355871886121,
+  "counts": {
+   "agree": 1391,
+   "other games": 4,
+   "other sets": 6,
+   "other winner": 4,
+   "pair not found": 5
+  },
+  "in_both": 1405,
+  "listed": 1410,
+  "tournaments": 60,
+  "tournaments_found": 48
+ },
+ "futures": {
+  "agree_percent": 99.57081545064378,
+  "counts": {
+   "agree": 2552,
+   "other games": 6,
+   "other sets": 2,
+   "other winner": 3,
+   "pair not found": 162
+  },
+  "in_both": 2563,
+  "listed": 2725
+ },
+ "tour": {
+  "agree_percent": 99.39795304033714,
+  "counts": {
+   "agree": 1651,
+   "other games": 1,
+   "other sets": 1,
+   "other winner": 8,
+   "pair not found": 1
+  },
+  "in_both": 1661,
+  "listed": 1662,
+  "tournaments": 60,
+  "tournaments_found": 55
+ }
+}

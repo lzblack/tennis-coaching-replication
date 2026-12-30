@@ -1,0 +1,30 @@
+[project]
+name = "tennis-coaching"
+version = "1.0.0"
+description = "Replication package: Coaching and Comebacks: Evidence from a Rule Change in Men's Professional Tennis"
+authors = [{ name = "Zhi Li", email = "zli@babson.edu" }]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "polars>=2.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "statsmodels>=0.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "tenniscoaching"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
